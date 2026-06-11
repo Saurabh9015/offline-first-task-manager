@@ -281,15 +281,15 @@ Possible future enhancements:
 
 ### Task List Screen
 
-![Task List](assets/screenshots/task_list.png)
+![Task List](assets/screenshots/task_list.jpeg)
 
 ### Add Task Screen
 
-![Add Task](assets/screenshots/add_task.png)
+![Add Task](assets/screenshots/add_task.jpeg)
 
 ### Completed Task Screen
 
-![Completed Task](assets/screenshots/completed_task.png)
+![Completed Task](assets/screenshots/completed_task.jpeg)
 
 ## Author
 
