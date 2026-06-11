@@ -277,6 +277,19 @@ Possible future enhancements:
 * Widget Testing
 
 ---
+## Screenshots
+
+### Task List Screen
+
+![Task List](assets/screenshots/task_list.png)
+
+### Add Task Screen
+
+![Add Task](assets/screenshots/add_task.png)
+
+### Completed Task Screen
+
+![Completed Task](assets/screenshots/completed_task.png)
 
 ## Author
 
